@@ -1,13 +1,9 @@
 <?php
 
-namespace Dashifen\WordPress\Plugins\MustUse;
+namespace Dashifen\WP\Plugins\MU;
 
 use Dashifen\WPHandler\Handlers\HandlerException;
-use Dashifen\WordPress\Plugins\MustUse\MUPluginLoader\Loader;
-
-if (!class_exists(Loader::class)) {
-  require_once 'vendor/autoload.php';
-}
+use Dashifen\WP\Plugins\MU\MUPluginLoader\Loader;
 
 (function () {
   try {
