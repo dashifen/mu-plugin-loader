@@ -1,6 +1,6 @@
 <?php
 
-namespace Dashifen\WordPress\Plugins\MustUse\MUPluginLoader;
+namespace Dashifen\WP\Plugins\MU\MUPluginLoader;
 
 use Dashifen\WPHandler\Handlers\Plugins\PluginHandlerInterface;
 

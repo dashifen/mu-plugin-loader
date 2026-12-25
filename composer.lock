@@ -45,7 +45,8 @@
                 "issues": "https://github.com/dashifen/case-changing-trait/issues",
                 "source": "https://github.com/dashifen/case-changing-trait/tree/1.0.1"
             },
-            "time": "2021-04-07T12:54:46+00:00"
+            "time": "2021-04-07T12:54:46+00:00",
+            "published-time": "2021-04-07T12:56:46+00:00"
         },
         {
             "name": "dashifen/collection",
@@ -87,7 +88,8 @@
                 "issues": "https://github.com/dashifen/collection/issues",
                 "source": "https://github.com/dashifen/collection/tree/3.0.0"
             },
-            "time": "2023-09-02T17:16:06+00:00"
+            "time": "2023-09-02T17:16:06+00:00",
+            "published-time": "2023-09-02T17:16:36+00:00"
         },
         {
             "name": "dashifen/debugging",
@@ -128,7 +130,8 @@
                 "issues": "https://github.com/dashifen/debugging/issues",
                 "source": "https://github.com/dashifen/debugging/tree/1.0.2"
             },
-            "time": "2024-01-08T14:24:44+00:00"
+            "time": "2024-01-08T14:24:44+00:00",
+            "published-time": "2024-01-08T14:24:58+00:00"
         },
         {
             "name": "dashifen/exception",
@@ -170,25 +173,27 @@
                 "issues": "https://github.com/dashifen/exception/issues",
                 "source": "https://github.com/dashifen/exception/tree/1.2.1"
             },
-            "time": "2025-01-02T17:24:05+00:00"
+            "time": "2025-01-02T17:24:05+00:00",
+            "published-time": "2025-01-02T17:24:36+00:00"
         },
         {
             "name": "dashifen/repository",
-            "version": "4.0.0",
+            "version": "4.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dashifen/repository.git",
-                "reference": "032cde0eaf6283377816cae340c84b299d6de779"
+                "reference": "abaa25b7b37bcf935c3ed8ba8ca48b439d2a13b2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dashifen/repository/zipball/032cde0eaf6283377816cae340c84b299d6de779",
-                "reference": "032cde0eaf6283377816cae340c84b299d6de779",
+                "url": "https://api.github.com/repos/dashifen/repository/zipball/abaa25b7b37bcf935c3ed8ba8ca48b439d2a13b2",
+                "reference": "abaa25b7b37bcf935c3ed8ba8ca48b439d2a13b2",
                 "shasum": ""
             },
             "require": {
                 "dashifen/case-changing-trait": "^1",
                 "dashifen/exception": "^1",
+                "ext-json": "*",
                 "php": ">=8.2"
             },
             "type": "library",
@@ -199,7 +204,7 @@
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "MIT"
+                "WTFPL"
             ],
             "authors": [
                 {
@@ -208,12 +213,13 @@
                     "role": "developer"
                 }
             ],
-            "description": "An object with read-only protected properties from which other objects can be extended.",
+            "description": "An object with read-only protected properties from which other objects can be extened.",
             "support": {
                 "issues": "https://github.com/dashifen/repository/issues",
-                "source": "https://github.com/dashifen/repository/tree/4.0.0"
+                "source": "https://github.com/dashifen/repository/tree/4.0.2"
             },
-            "time": "2023-09-05T17:51:39+00:00"
+            "time": "2025-03-07T15:28:51+00:00",
+            "published-time": "2025-03-07T15:29:15+00:00"
         },
         {
             "name": "dashifen/transformer",
@@ -255,29 +261,31 @@
                 "issues": "https://github.com/dashifen/transformer/issues",
                 "source": "https://github.com/dashifen/transformer/tree/2.2.0"
             },
-            "time": "2020-03-11T14:56:21+00:00"
+            "time": "2020-03-11T14:56:21+00:00",
+            "published-time": "2020-03-11T14:57:04+00:00"
         },
         {
             "name": "dashifen/wp-debugging",
-            "version": "1.0.2",
+            "version": "1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dashifen/wp-debugging.git",
-                "reference": "d4cc5c6d1736a8ac909c60cf866b564d0779e9bf"
+                "reference": "e24d580e26394f06d356bd4933c9d02e81386a85"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dashifen/wp-debugging/zipball/d4cc5c6d1736a8ac909c60cf866b564d0779e9bf",
-                "reference": "d4cc5c6d1736a8ac909c60cf866b564d0779e9bf",
+                "url": "https://api.github.com/repos/dashifen/wp-debugging/zipball/e24d580e26394f06d356bd4933c9d02e81386a85",
+                "reference": "e24d580e26394f06d356bd4933c9d02e81386a85",
                 "shasum": ""
             },
             "require": {
-                "dashifen/debugging": "^1.0"
+                "dashifen/debugging": "^1.0",
+                "php": ">=8.2"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "Dashifen\\WPDebugging\\": "src"
+                    "Dashifen\\WP\\Debugging\\": "src"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -294,22 +302,23 @@
             "description": "A PHP trait that can be used by other objects for on-screen debugging within a WordPress environment.",
             "support": {
                 "issues": "https://github.com/dashifen/wp-debugging/issues",
-                "source": "https://github.com/dashifen/wp-debugging/tree/1.0.2"
+                "source": "https://github.com/dashifen/wp-debugging/tree/1.1.0"
             },
-            "time": "2023-09-19T18:25:25+00:00"
+            "time": "2026-12-13T01:36:18+00:00",
+            "published-time": "2026-12-13T01:36:35+00:00"
         },
         {
             "name": "dashifen/wp-handler",
-            "version": "11.0.8",
+            "version": "11.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dashifen/wp-handler.git",
-                "reference": "c8ac128dab81d09cd0286b9d9e097432ef46a22a"
+                "reference": "9821e3db6f5da0550e640bcf78852b5131942c9d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dashifen/wp-handler/zipball/c8ac128dab81d09cd0286b9d9e097432ef46a22a",
-                "reference": "c8ac128dab81d09cd0286b9d9e097432ef46a22a",
+                "url": "https://api.github.com/repos/dashifen/wp-handler/zipball/9821e3db6f5da0550e640bcf78852b5131942c9d",
+                "reference": "9821e3db6f5da0550e640bcf78852b5131942c9d",
                 "shasum": ""
             },
             "require": {
@@ -343,9 +352,10 @@
             "description": "An object to define handlers for various WordPress action and filter hooks using protected methods. ",
             "support": {
                 "issues": "https://github.com/dashifen/wp-handler/issues",
-                "source": "https://github.com/dashifen/wp-handler/tree/11.0.8"
+                "source": "https://github.com/dashifen/wp-handler/tree/11.1.0"
             },
-            "time": "2025-01-09T17:49:59+00:00"
+            "time": "2025-08-11T12:52:23+00:00",
+            "published-time": "2025-08-11T12:52:41+00:00"
         }
     ],
     "packages-dev": [],
@@ -358,5 +368,5 @@
         "php": ">=8.4"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }

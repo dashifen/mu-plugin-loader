@@ -12,7 +12,7 @@
   ],
   "autoload": {
     "psr-4": {
-      "Dashifen\\WordPress\\Plugins\\MustUse\\MUPluginLoader\\": "src"
+      "Dashifen\\WP\\Plugins\\MU\\MUPluginLoader\\": "src"
     }
   },
   "require": {

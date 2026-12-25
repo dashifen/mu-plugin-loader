@@ -3,7 +3,7 @@
  * @noinspection PhpIncludeInspection
  */
 
-namespace Dashifen\WordPress\Plugins\MustUse\MUPluginLoader;
+namespace Dashifen\WP\Plugins\MU\MUPluginLoader;
 
 use DirectoryIterator;
 use WP_Plugins_List_Table;
