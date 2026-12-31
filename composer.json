@@ -7,7 +7,8 @@
   "authors": [
     {
       "name": "David Dashifen Kees",
-      "email": "dashifen@dashifen.com"
+      "email": "dashifen@dashifen.com",
+      "role": "developer"
     }
   ],
   "autoload": {
@@ -17,7 +18,7 @@
   },
   "require": {
     "php": ">=8.4",
-    "dashifen/wp-handler": "^11.0"
+    "dashifen/wp-handler": "dev-remove-repositories"
   },
   "config": {
     "optimize-autoloader": true,
