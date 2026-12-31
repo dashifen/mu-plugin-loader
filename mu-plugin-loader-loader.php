@@ -1,10 +1,10 @@
 <?php
 /**
  * Plugin Name: MU Plugin Loader
- * Description: A MU plugin that loads other MU plugins.  The one it loads are listed below with an em dash (—) prior to their names.
+ * Description: A MU plugin that loads other MU plugins.
  * Author URI: mailto:dashifen@dashifen.com
  * Author: David Dashifen Kees
- * Version: 3.0.1
+ * Version: 4.0.0
  *
  * @noinspection PhpIncludeInspection
  */
